@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Orca, Paradev, Vibe Kanban, Claude Squad, Nimbalyst and omp (Oh My Pi) compared — GitHub stars, platforms, layers, agents and mobile. Verified 22 December 2026.">
-<title>Agent Orchestrators Compared — Orca, Paradev, Vibe Kanban, Claude Squad, Nimbalyst &amp; omp</title>
+<meta name="description" content="Hermes Agent, Orca, Paperclip, Paradev, Vibe Kanban, Claude Squad, Nimbalyst and omp (Oh My Pi) compared — GitHub stars, platforms, layers, agents and mobile. Verified 22 December 2026.">
+<title>Agent Orchestrators Compared — Hermes Agent, Orca, Paperclip, Paradev, Vibe Kanban, Claude Squad, Nimbalyst &amp; omp</title>
 <style>
   :root{
     --bg:#0f0f23; --panel:#1a1a2e; --panel2:#222244; --line:#2a2a4a;
@@ -101,22 +101,24 @@
 
   <header>
     <h1>Agent Orchestrators <span class="grad">Compared</span></h1>
-    <p class="sub">Orca &middot; Paradev &middot; Vibe Kanban &middot; Claude Squad &middot; Nimbalyst &middot; <strong>omp</strong> (Oh My Pi) — stars, layers, platforms, agents and mobile. Re-verified on GitHub, 22 December 2026.</p>
+    <p class="sub"><strong>Hermes Agent</strong> &middot; Orca &middot; <strong>Paperclip</strong> &middot; Paradev &middot; Vibe Kanban &middot; Claude Squad &middot; Nimbalyst &middot; <strong>omp</strong> (Oh My Pi) — stars, layers, platforms, agents and mobile. Re-verified on GitHub, 22 December 2026.</p>
   </header>
 
   <div class="verdict" role="note">
-    <strong>&#127942; Orca — by a wide margin.</strong>
-    <p>Orca has <strong>204,793 stars</strong> — 4.9&times; the next tool. But read the layer difference below before choosing: omp is not a rival orchestrator, it is an agent that runs <em>inside</em> one.</p>
+    <strong>&#127942; Hermes Agent — most stars of all eight.</strong>
+    <p>Hermes Agent has <strong>275,497 stars</strong>. But it is an <em>inner</em> agent, not an orchestrator — among orchestrators, Orca still leads with <strong>204,793</strong> (1.7&times; Paperclip&rsquo;s 123,752). Read the layer difference below before choosing.</p>
   </div>
 
   <h2>GitHub stars</h2>
   <div class="panel" aria-label="GitHub star counts, bar chart">
-    <div class="bar-row"><span class="name">Orca</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="stars">204,793</span></div>
-    <div class="bar-row"><span class="name">omp</span><div class="track"><div class="fill blue" style="width:20.4%"></div></div><span class="stars">41,809</span></div>
-    <div class="bar-row"><span class="name">Vibe Kanban</span><div class="track"><div class="fill" style="width:14.2%"></div></div><span class="stars">29,073</span></div>
-    <div class="bar-row"><span class="name">Paradev</span><div class="track"><div class="fill green" style="width:8.6%"></div></div><span class="stars">17,654</span></div>
-    <div class="bar-row"><span class="name">Claude Squad</span><div class="track"><div class="fill green" style="width:4.4%"></div></div><span class="stars">9,012</span></div>
-    <div class="bar-row"><span class="name">Nimbalyst</span><div class="track"><div class="fill green" style="width:1.1%"></div></div><span class="stars">2,224</span></div>
+    <div class="bar-row"><span class="name">Hermes Agent</span><div class="track"><div class="fill blue" style="width:100%"></div></div><span class="stars">275,497</span></div>
+    <div class="bar-row"><span class="name">Orca</span><div class="track"><div class="fill" style="width:74.3%"></div></div><span class="stars">204,793</span></div>
+    <div class="bar-row"><span class="name">Paperclip</span><div class="track"><div class="fill" style="width:44.9%"></div></div><span class="stars">123,752</span></div>
+    <div class="bar-row"><span class="name">omp</span><div class="track"><div class="fill blue" style="width:15.2%"></div></div><span class="stars">41,809</span></div>
+    <div class="bar-row"><span class="name">Vibe Kanban</span><div class="track"><div class="fill" style="width:10.6%"></div></div><span class="stars">29,073</span></div>
+    <div class="bar-row"><span class="name">Paradev</span><div class="track"><div class="fill green" style="width:6.4%"></div></div><span class="stars">17,654</span></div>
+    <div class="bar-row"><span class="name">Claude Squad</span><div class="track"><div class="fill green" style="width:3.3%"></div></div><span class="stars">9,012</span></div>
+    <div class="bar-row"><span class="name">Nimbalyst</span><div class="track"><div class="fill green" style="width:0.8%"></div></div><span class="stars">2,224</span></div>
     <p class="note">Linear scale, counted 22 Dec 2026. Stars measure popularity, not quality — see the layer and status notes below.</p>
   </div>
 
@@ -127,8 +129,8 @@
       <h3>Orchestrators <em>around</em> agents</h3>
       <p>Run several external agent CLIs in parallel, each in its own git worktree. You supervise them as black boxes.</p>
       <ul>
-        <li>&#8226; Orca</li><li>&#8226; Paradev</li><li>&#8226; Vibe Kanban</li>
-        <li>&#8226; Claude Squad</li><li>&#8226; Nimbalyst</li>
+        <li>&#8226; Orca</li><li>&#8226; Paperclip</li><li>&#8226; Paradev</li>
+        <li>&#8226; Vibe Kanban</li><li>&#8226; Claude Squad</li><li>&#8226; Nimbalyst</li>
       </ul>
     </div>
     <div class="layer inner">
@@ -136,18 +138,32 @@
       <h3>One agent <em>with</em> subagents</h3>
       <p>A single coding agent whose <code>task</code> tool fans out parallel subagents into isolated worktrees.</p>
       <ul>
-        <li>&#8226; omp (Oh My Pi)</li>
-        <li>&#8226; 60+ providers &middot; 31 built-in tools</li>
-        <li>&#8226; Fork of Mario Zechner&rsquo;s Pi</li>
+        <li>&#8226; Hermes Agent</li><li>&#8226; omp (Oh My Pi)</li>
+        <li>&#8226; Subagents, memory &amp; skills</li>
+        <li>&#8226; Any model provider</li>
       </ul>
     </div>
   </div>
-  <p class="arrow">&darr; They compose: run <strong>omp</strong> as one worker inside Orca, alongside Claude Code and Codex.</p>
+  <p class="arrow">&darr; They compose: run <strong>Hermes Agent</strong> or <strong>omp</strong> as workers inside Orca — or inside Paperclip, which manages whole orgs of agents (it now ships a Hermes adapter).</p>
 
-  <h2>The six tools</h2>
+  <h2>The eight tools</h2>
   <div class="cards">
 
     <article class="card top">
+      <h3><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a></h3>
+      <div class="badges"><span class="badge gold">275,497 &#9733;</span><span class="badge">MIT</span><span class="badge blue">Inner</span></div>
+      <ul>
+        <li><b>What:</b> Self-improving agent from Nous Research</li>
+        <li><b>Form:</b> Desktop app, CLI, iOS + Android apps, chat gateway (Telegram, Discord, Slack&hellip;)</li>
+        <li><b>Platforms:</b> macOS, Windows, Linux</li>
+        <li><b>Parallelism:</b> Subagents; any model provider</li>
+        <li><b>Extras:</b> Memory, skills, cron automations, 6 terminal backends</li>
+      </ul>
+      <p class="pick"><b>Pick it if:</b> you want one agent that learns your preferences and runs everywhere — it&rsquo;s the agent behind this page.</p>
+      <p class="links"><a href="https://hermesagent.com/">hermesagent.com</a> &middot; <a href="https://github.com/NousResearch/hermes-agent">GitHub</a></p>
+    </article>
+
+    <article class="card">
       <h3><a href="https://github.com/stablyai/orca">Orca</a></h3>
       <div class="badges"><span class="badge gold">204,793 &#9733;</span><span class="badge">MIT</span><span class="badge blue">Outer</span></div>
       <ul>
@@ -158,8 +174,23 @@
         <li><b>Mobile:</b> iOS + Android companion</li>
         <li><b>Extras:</b> Worktrees, remote servers, Slack / Linear / GitHub bots</li>
       </ul>
-      <p class="pick"><b>Pick it if:</b> you want the most popular GUI + mobile way to run many agents.</p>
+      <p class="pick"><b>Pick it if:</b> you want the most popular GUI + mobile orchestrator for many agents.</p>
       <p class="links"><a href="https://orca.dev">orca.dev</a> &middot; <a href="https://github.com/stablyai/orca">GitHub</a></p>
+    </article>
+
+    <article class="card">
+      <h3><a href="https://github.com/paperclipai/paperclip">Paperclip</a></h3>
+      <div class="badges"><span class="badge gold">123,752 &#9733;</span><span class="badge">MIT</span><span class="badge blue">Outer</span></div>
+      <ul>
+        <li><b>What:</b> &ldquo;The company&rdquo; — orchestration for <em>teams</em> of agents</li>
+        <li><b>Form:</b> Self-hosted server + web UI (Node.js 24+)</li>
+        <li><b>Platforms:</b> Any OS with Node.js 24+</li>
+        <li><b>Agents:</b> Claude Code, Codex, Cursor, Gemini, OpenCode, Pi, Hermes, OpenClaw</li>
+        <li><b>Extras:</b> Org charts, budgets, governance, worktrees; Cloud waitlist</li>
+        <li><b>Mobile:</b> <span class="no">No</span> dedicated app — web UI</li>
+      </ul>
+      <p class="pick"><b>Pick it if:</b> you want to run a whole org of agents, not just parallel tasks.</p>
+      <p class="links"><a href="https://paperclip.ing">paperclip.ing</a> &middot; <a href="https://github.com/paperclipai/paperclip">GitHub</a></p>
     </article>
 
     <article class="card">
@@ -239,7 +270,9 @@
     <table>
       <thead><tr><th>Tool</th><th>Stars</th><th>Layer</th><th>Form</th><th>Mac</th><th>Windows</th><th>Linux</th><th>Mobile</th><th>Status</th></tr></thead>
       <tbody>
+        <tr><td>Hermes Agent</td><td>275,497</td><td>Inner</td><td>Desktop / CLI</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">iOS + Android</td><td>Active</td></tr>
         <tr><td>Orca</td><td>204,793</td><td>Outer</td><td>Desktop</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">iOS + Android</td><td>Active</td></tr>
+        <tr><td>Paperclip</td><td>123,752</td><td>Outer</td><td>Server + web</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="no">No</td><td>Active</td></tr>
         <tr><td>omp</td><td>41,809</td><td>Inner</td><td>Terminal</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="no">No</td><td>Active</td></tr>
         <tr><td>Vibe Kanban</td><td>29,073</td><td>Outer</td><td>Web / local</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="no">No</td><td><span class="no">Sunsetting</span></td></tr>
         <tr><td>Paradev</td><td>17,654</td><td>Outer</td><td>Desktop</td><td class="yes">Yes</td><td class="no">Not yet</td><td class="yes">Yes</td><td class="yes">iOS + Android</td><td>Active</td></tr>
@@ -251,7 +284,9 @@
 
   <h2>Bottom line</h2>
   <ul class="pick-list">
-    <li><b>Mac user, want GUI + phone + many agents?</b> Orca — the clear leader on stars and features.</li>
+    <li><b>One agent that grows with you, on phone + desktop?</b> Hermes Agent — the most-starred tool here, and the one running this page.</li>
+    <li><b>Want a whole org of agents, not just parallel tasks?</b> Paperclip — company-level orchestration.</li>
+    <li><b>Mac user, want GUI + phone + many agents?</b> Orca — the clear leader among GUI orchestrators.</li>
     <li><b>Want one strong agent that spawns its own subagents?</b> omp — and run it inside Orca if you want mobile oversight.</li>
     <li><b>Mac/Linux only, no Windows needed?</b> Paradev is the closest Orca-shaped alternative, with iOS + Android apps.</li>
     <li><b>Terminal-only is fine?</b> Claude Squad is the lightest option.</li>
@@ -259,7 +294,7 @@
   </ul>
 
   <footer>
-    <p>Verified 22 December 2026 from GitHub (star counts re-checked today) and each project&rsquo;s README. Identities: Orca = <a href="https://github.com/stablyai/orca">stablyai/orca</a>; omp = Oh My Pi, <a href="https://github.com/can1357/oh-my-pi">can1357/oh-my-pi</a>; Paradev = <a href="https://github.com/ParadevAI/Paradev">ParadevAI/Paradev</a> (ex-Superset). Stars measure popularity, not quality.</p>
+    <p>Verified 22 December 2026 from GitHub (star counts re-checked today) and each project&rsquo;s README. Identities: Hermes Agent = <a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a>; Orca = <a href="https://github.com/stablyai/orca">stablyai/orca</a>; Paperclip = <a href="https://github.com/paperclipai/paperclip">paperclipai/paperclip</a>; omp = Oh My Pi, <a href="https://github.com/can1357/oh-my-pi">can1357/oh-my-pi</a>; Paradev = <a href="https://github.com/ParadevAI/Paradev">ParadevAI/Paradev</a> (ex-Superset). Stars measure popularity, not quality.</p>
   </footer>
 
 </div>
